@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Technova</title>
+</head>
+
+<body>
+    <header>
+        <h1>TechNova Summit</h1>
+        <p>Learn <strong>Modern HTML</strong> using <em>Semantic Elements.</em></p>
+        <hr>
+    </header>
+
+    <nav>
+        <a href="#Home">Home</a> |
+        <a href="#Sessions">Sessions</a> |
+        <a href="#Register">Register</a> |
+        <a href="#Contact">Contact</a> |
+        <hr>
+    </nav>
+
+    <section id="Home">
+        <h2>Welcome to TechNova</h2>
+        <p>Modern HTML help browsers , search engines and screen readers understand your webpages better.</p>
+        <img src="https://media.konfhub.com/event_poster/2025/March/27/1743101670308-1699fb32-25ad-43c6-9dca-847d3a5e19f2.png"
+            height="300px" width="500px" alt="Students attending TechNova Summit ">
+        <hr>
+    </section>
+
+    <section>
+        <h2 id="Sessions">Upcoming Sessions</h2>
+        <ul>
+            <li>HTML5 Basics</li>
+            <li>Semantic Layout</li>
+            <li>Forms & Accessibility</li>
+        </ul>
+        <hr>
+    </section>
+
+    <section>
+    <h2>Quick Facts</h2>
+    <table border="1">
+        <tr>
+            <th>Topic</th>
+            <th>Duration</th>
+        </tr>
+        <tr>
+            <td>HTML Fundamentals</td>
+            <td>2 Hours</td>
+        </tr>
+        <tr>
+            <td>Semantic HTML</td>
+            <td>1.5 Hours</td>
+        </tr>
+        <tr>
+            <td>Forms</td>
+            <td>2 Hours</td>
+        </tr>
+        <hr>
+        </section>
+    </table>
+
+
+    <main>
+        <h2 id="Register">Register</h2>
+        <form action="#">
+            <!-- Name -->
+            <label for="name">Name</label><br>
+            <input type="text" id="name" name="name" placeholder="Enter your name" required>
+        </form>
+        <br>
+
+        <!-- Email -->
+        <form action="#">
+            <label for="email">Email</label><br>
+            <input type="email" name="email" id="email" placeholder="Enter your email" required>
+        </form>
+        <br>
+
+        <!-- Role -->
+        <form action="#">
+            <label for="Role">Role</label><br>
+            <input type="radio" name="Role" id="Role" required>
+
+            <label for="Role">Student</label><br>
+            <input type="radio" name="Role" id="Role" required>
+
+            <label for="Role">Professional</label>
+        </form>
+        <br>
+
+        <!-- Workshop -->
+        <label for="workshop">Workshop</label><br>
+        <select name="workshop" id="workshop">
+            <option value="HTML">HTML</option>
+            <option value="CSS">CSS</option>
+            <option value="Javascript">Javascript</option>
+        </select>
+        <br>
+
+
+        <!-- Message -->
+         <br>
+        <form action="#">
+            <label for="Message">Message</label><br>
+            <textarea type="text" name="message" id="message" placeholder="Enter your message" required></textarea>
+        </form>
+        <br>
+
+        <button>
+            <label for="Register">Reigster</label>
+        </button>
+        <hr>
+    </main>
+
+    <nav>
+        <h2>Did You Know?</h2>
+        <p>HTML stands for <strong>Hyper Text Markup Language.</strong></p>
+    </nav>
+    <hr>
+
+    <!-- footer -->
+    <footer id="Contact">
+        <p>&copy; 2026 TechNova Summit </p>
+        <a href="mailto">info@technova.com</a>
+        <p>Created By - Harshit Vishwkarma</p>
+    </footer>
+
+</body>
+
+</html>
